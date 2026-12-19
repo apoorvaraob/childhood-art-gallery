@@ -21,7 +21,17 @@
 
   "pretendGuests": 5,
 
-  "art": [],
+  "art": [
+    {"file": "art/under-the-sea-party.jpg", "title": "Under the Sea Party", "medium": "Markers on a coloring page", "year": "2026", "note": "", "pledges": 0},
+    {"file": "art/orange-whirlwind.jpg", "title": "Orange Whirlwind", "medium": "Oil pastel and paint", "year": "2026", "note": "", "pledges": 0},
+    {"file": "art/three-owls-at-night.jpg", "title": "Three Owls at Night", "medium": "Markers on a coloring page", "year": "2026", "note": "", "pledges": 0},
+    {"file": "art/sunset-fizz.jpg", "title": "Sunset Fizz", "medium": "Watercolor and sponge", "year": "2026", "note": "", "pledges": 0},
+    {"file": "art/deep-blue-sea.jpg", "title": "Deep Blue Sea", "medium": "Markers on a coloring page", "year": "2026", "note": "", "pledges": 0},
+    {"file": "art/purple-drip.jpg", "title": "Purple Drip", "medium": "Paint", "year": "2026", "note": "", "pledges": 0},
+    {"file": "art/dinosaur-and-the-orange-tree.jpg", "title": "Dinosaur and the Orange Tree", "medium": "Marker on a coloring page", "year": "2026", "note": "", "pledges": 0},
+    {"file": "art/green-caterpillar.jpg", "title": "Green Caterpillar", "medium": "Paint and crayon", "year": "2026", "note": "", "pledges": 0},
+    {"file": "art/bluebird.jpg", "title": "Bluebird", "medium": "Markers on a coloring page", "year": "2026", "note": "", "pledges": 0}
+  ],
 
   "guestbook": []
 }
