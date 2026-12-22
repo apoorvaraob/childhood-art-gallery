@@ -30,7 +30,10 @@
     {"file": "art/purple-drip.jpg", "title": "Purple Drip", "medium": "Paint", "year": "2026", "note": "", "pledges": 0},
     {"file": "art/dinosaur-and-the-orange-tree.jpg", "title": "Dinosaur and the Orange Tree", "medium": "Marker on a coloring page", "year": "2026", "note": "", "pledges": 0},
     {"file": "art/green-caterpillar.jpg", "title": "Green Caterpillar", "medium": "Paint and crayon", "year": "2026", "note": "", "pledges": 0},
-    {"file": "art/bluebird.jpg", "title": "Bluebird", "medium": "Markers on a coloring page", "year": "2026", "note": "", "pledges": 0}
+    {"file": "art/bluebird.jpg", "title": "Bluebird", "medium": "Markers on a coloring page", "year": "2026", "note": "", "pledges": 0},
+    {"file": "art/purple-jet.jpg", "title": "Purple Jet", "medium": "Markers on lined paper", "year": "2026", "note": "", "pledges": 0},
+    {"file": "art/the-pilot.jpg", "title": "The Pilot", "medium": "Markers on lined paper", "year": "2026", "note": "", "pledges": 0},
+    {"file": "art/stripes-on-a-tray.jpg", "title": "Stripes on a Tray", "medium": "Paint on a foam tray", "year": "2026", "note": "", "pledges": 0}
   ],
 
   "guestbook": []
