@@ -6,35 +6,125 @@
     "Leo (age 4½) is a Pre-K artist known for bold, colorful work in a variety of mediums. When he isn’t in the studio, he can be found baking with his mama, riding his bike, swimming, and enjoying music fun time.",
     "His influences include the podcasts Curious Kids Everyday, Deep Blue Sea, Thomas & Friends Storytime and Sleepytime Pups. He is a keen player of board games, especially Snakes and Ladders and Operation. In his spare time, he redesigns playgrounds with his dada."
   ],
-
   "email": "catnap04.oily@icloud.com",
   "formKey": "b2d90424-899b-4d6f-ab72-e9746eec1d4b",
   "cause": "A good local cause of your choice, near where you live",
   "howToDonate": "There is nothing to pay now. Pick any good cause near you, whatever kind you like (a food bank, library, school, animal shelter or park, for example), and give your pledged donation or volunteer hours there within the next few months.",
   "suggestedDonation": 1,
-
   "totals": {
-    "pledges": 0,
-    "donated": 0,
-    "volunteerHours": 0
+    "pledges": 1,
+    "donated": 1.0,
+    "volunteerHours": 0.0
   },
-
   "pretendGuests": 5,
-
   "art": [
-    {"file": "art/under-the-sea-party.jpg", "title": "Under the Sea Party", "medium": "Markers on a coloring page", "year": "2026", "note": "", "pledges": 0},
-    {"file": "art/orange-whirlwind.jpg", "title": "Orange Whirlwind", "medium": "Oil pastel and paint", "year": "2026", "note": "", "pledges": 0},
-    {"file": "art/three-owls-at-night.jpg", "title": "Three Owls at Night", "medium": "Markers on a coloring page", "year": "2026", "note": "", "pledges": 0},
-    {"file": "art/sunset-fizz.jpg", "title": "Sunset Fizz", "medium": "Watercolor and sponge", "year": "2026", "note": "", "pledges": 0},
-    {"file": "art/deep-blue-sea.jpg", "title": "Deep Blue Sea", "medium": "Markers on a coloring page", "year": "2026", "note": "", "pledges": 0},
-    {"file": "art/purple-drip.jpg", "title": "Purple Drip", "medium": "Paint", "year": "2026", "note": "", "pledges": 0},
-    {"file": "art/dinosaur-and-the-orange-tree.jpg", "title": "Dinosaur and the Orange Tree", "medium": "Marker on a coloring page", "year": "2026", "note": "", "pledges": 0},
-    {"file": "art/green-caterpillar.jpg", "title": "Green Caterpillar", "medium": "Paint and crayon", "year": "2026", "note": "", "pledges": 0},
-    {"file": "art/bluebird.jpg", "title": "Bluebird", "medium": "Markers on a coloring page", "year": "2026", "note": "", "pledges": 0},
-    {"file": "art/purple-jet.jpg", "title": "Purple Jet", "medium": "Markers on lined paper", "year": "2026", "note": "", "pledges": 0},
-    {"file": "art/the-pilot.jpg", "title": "The Pilot", "medium": "Markers on lined paper", "year": "2026", "note": "", "pledges": 0},
-    {"file": "art/stripes-on-a-tray.jpg", "title": "Stripes on a Tray", "medium": "Paint on a foam tray", "year": "2026", "note": "", "pledges": 0}
+    {
+      "file": "art/under-the-sea-party.jpg",
+      "title": "Under the Sea Party",
+      "medium": "Markers on a coloring page",
+      "year": "2026",
+      "note": "",
+      "pledges": 0
+    },
+    {
+      "file": "art/orange-whirlwind.jpg",
+      "title": "Orange Whirlwind",
+      "medium": "Oil pastel and paint",
+      "year": "2026",
+      "note": "",
+      "pledges": 0
+    },
+    {
+      "file": "art/three-owls-at-night.jpg",
+      "title": "Three Owls at Night",
+      "medium": "Markers on a coloring page",
+      "year": "2026",
+      "note": "",
+      "pledges": 0
+    },
+    {
+      "file": "art/sunset-fizz.jpg",
+      "title": "Sunset Fizz",
+      "medium": "Watercolor and sponge",
+      "year": "2026",
+      "note": "",
+      "pledges": 0
+    },
+    {
+      "file": "art/deep-blue-sea.jpg",
+      "title": "Deep Blue Sea",
+      "medium": "Markers on a coloring page",
+      "year": "2026",
+      "note": "",
+      "pledges": 0
+    },
+    {
+      "file": "art/purple-drip.jpg",
+      "title": "Purple Drip",
+      "medium": "Paint",
+      "year": "2026",
+      "note": "",
+      "pledges": 0
+    },
+    {
+      "file": "art/dinosaur-and-the-orange-tree.jpg",
+      "title": "Dinosaur and the Orange Tree",
+      "medium": "Marker on a coloring page",
+      "year": "2026",
+      "note": "",
+      "pledges": 0
+    },
+    {
+      "file": "art/green-caterpillar.jpg",
+      "title": "Green Caterpillar",
+      "medium": "Paint and crayon",
+      "year": "2026",
+      "note": "",
+      "pledges": 0
+    },
+    {
+      "file": "art/bluebird.jpg",
+      "title": "Bluebird",
+      "medium": "Markers on a coloring page",
+      "year": "2026",
+      "note": "",
+      "pledges": 0
+    },
+    {
+      "file": "art/purple-jet.jpg",
+      "title": "Purple Jet",
+      "medium": "Markers on lined paper",
+      "year": "2026",
+      "note": "",
+      "pledges": 1
+    },
+    {
+      "file": "art/the-pilot.jpg",
+      "title": "The Pilot",
+      "medium": "Markers on lined paper",
+      "year": "2026",
+      "note": "",
+      "pledges": 0
+    },
+    {
+      "file": "art/stripes-on-a-tray.jpg",
+      "title": "Stripes on a Tray",
+      "medium": "Paint on a foam tray",
+      "year": "2026",
+      "note": "",
+      "pledges": 0
+    }
   ],
-
-  "guestbook": []
+  "guestbook": [
+    {
+      "name": "Roman L",
+      "date": "2026-12-22",
+      "message": "What a beautiful color scheme for that airplane!"
+    },
+    {
+      "name": "Roman L",
+      "date": "2026-12-22",
+      "message": "I love your creativity! Keep thinking outside the box. We are lucky to get to enjoy your creations!"
+    }
+  ]
 }
