@@ -250,7 +250,7 @@ VIEWS.pledge=function(id){
     if(addr&&!okAddr(addr)){toast('That email address doesn\u2019t look right.');return;}
     direct.disabled=true;direct.textContent='Sending\u2026';
     try{const f={name:name.value.trim()||'A guest',message:text()};if(addr)f.email=addr;await sendForm(subject(),f);
-      openView('thanks',{text:a?'Your pledge is on its way. The curator will email you the picture.':'Your pledge is on its way. Thank you for supporting '+kid()+'.'});}
+      openView('thanks',{text:'We\u2019ve recorded your pledge. It will appear on the pledge board after review, within a few hours.'+(a?' The curator will email you the picture.':' Thank you for supporting '+kid()+'.')});}
     catch(err){direct.disabled=false;direct.textContent='Send my pledge';fb.hidden=false;toast('That didn\u2019t send. Try again, or use the options below.');}
   }},'Send my pledge');
   return{title:'Pledge for '+what,body:[
@@ -317,7 +317,7 @@ VIEWS.sign=function(){
     h('button',{class:'btn',onclick:e=>{if(check(e))copyText((to?'To: '+to+'\nSubject: '+subject()+'\n\n':'')+text());}},key?'Copy my signature':'Copy my signature instead'));
   const direct=key&&h('button',{class:'btn go',onclick:async e=>{
     if(!check(e))return;direct.disabled=true;direct.textContent='Sending\u2026';
-    try{await sendForm(subject(),{name:name.value.trim(),message:text()});openView('thanks',{text:'Your message is on its way to '+kid()+'. It shows in the guest book once the curator adds it.'});}
+    try{await sendForm(subject(),{name:name.value.trim(),message:text()});openView('thanks',{text:'We\u2019ve recorded your message for '+kid()+'. It will appear in the guest book after review, within a few hours.'});}
     catch(err){direct.disabled=false;direct.textContent='Send to '+kid();fb.hidden=false;toast('That didn\u2019t send. Try again, or use the options below.');}
   }},'Send to '+kid());
   return{title:'Sign the guest book',body:[
